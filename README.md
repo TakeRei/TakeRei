@@ -139,8 +139,14 @@
 <table>
   <tr>
     <td width="25%" align="center"><img src="./assets/works/mr-tumiki.gif" alt="HoloLens 2 向けMR積み木の体験映像" width="100%"><br><sub><b><a href="https://github.com/TakeRei/TumikiMR">MR積み木</a></b><br>HoloLens 2</sub></td>
+    <td width="25%" align="center"><img src="./assets/works/mr-3dsmile.gif" alt="HoloLens 2 向けMRコンテンツ3Dsmileの体験映像" width="100%"><br><sub><b><a href="https://github.com/TakeRei/3Dsmile">3Dsmile</a></b><br>HoloLens 2</sub></td>
+    <td width="25%" align="center"><img src="./assets/works/mr-schoolnavi.gif" alt="キャンパスの3Dマップで建物を案内するSchoolNavigationの体験映像" width="100%"><br><sub><b><a href="https://github.com/TakeRei/SchoolNavigation">SchoolNavigation</a></b><br>HoloLens 2 + Blender</sub></td>
+    <td width="25%" align="center"><img src="./assets/works/mr-kyodo.gif" alt="石川県の郷土料理を題材にしたHoloLens 2 向けMRコンテンツの体験映像" width="100%"><br><sub><b>イヌワシ様と魔法の郷土料理</b><br>HoloLens 2 + Blender</sub></td>
+  </tr>
+  <tr>
     <td width="25%" align="center"><img src="./assets/works/mr-room.gif" alt="Meta Quest 3 + mocopi のMRコンテンツの体験映像" width="100%"><br><sub><b>水に波紋が広がるMR</b><br>Meta Quest 3 + mocopi</sub></td>
     <td width="25%" align="center"><img src="./assets/works/pm-yaizu.gif" alt="商業施設の外壁へのプロジェクションマッピング" width="100%"><br><sub><b>商業施設の外壁への投影</b><br>Blender + MadMapper</sub></td>
+    <td width="25%" align="center"><img src="./assets/works/pm-school.gif" alt="学校校舎の壁面へのプロジェクションマッピング" width="100%"><br><sub><b>学校校舎の壁面への投影</b><br>Blender + MadMapper</sub></td>
     <td width="25%" align="center"><img src="./assets/works/pm-interactive.gif" alt="体験者の動きに反応するインタラクティブな投影コンテンツ" width="100%"><br><sub><b>インタラクティブPM</b><br>TouchDesigner</sub></td>
   </tr>
 </table>
@@ -158,5 +164,4 @@
 </details>
 
 ---
-
 <sub>※ このアカウントは、作品を就職活動用に整理して2026年に新しく作成したものです。制作は学部2年次(2023年)から続けています。</sub>
